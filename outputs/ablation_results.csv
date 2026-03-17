@@ -1,0 +1,4 @@
+config,cv_accuracy_mean,cv_accuracy_std,cv_f1_macro_mean,cv_f1_macro_std
+text_only,0.6217,0.0113,0.6218,0.0119
+meta_only,0.175,0.024,0.1742,0.026
+text+meta,0.6242,0.0049,0.6252,0.0044

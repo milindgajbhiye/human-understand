@@ -1,0 +1,95 @@
+id,journal_text,emotional_state,pred_state,intensity,pred_intensity,reflection_quality,stress_level,energy_level,face_emotion_hint,time_of_day
+559,During the session mind was all over the place. Later it changed felt better after a bit.,calm,mixed,5,1,conflicted,2,5,neutral_face,afternoon
+764,still heavy,focused,overwhelmed,2,2,clear,3,5,,afternoon
+740,Honestly got distracted again.,overwhelmed,mixed,2,1,vague,2,4,tired_face,evening
+789,at first kept thinking about work. later it changed still a bit off tbh.,focused,restless,1,3,vague,5,4,neutral_face,night
+515,At first felt heavy.,mixed,overwhelmed,1,2,vague,3,3,neutral_face,evening
+632,honestly not much change,mixed,overwhelmed,3,2,conflicted,3,1,,night
+514,felt good for a moment,neutral,calm,4,5,clear,1,3,tired_face,morning
+701,Honestly breathing slowed down.,focused,restless,3,4,conflicted,2,2,calm_face,afternoon
+564,kinda calm now,overwhelmed,focused,1,3,vague,4,3,,afternoon
+508,At first felt good for a moment.,restless,calm,5,3,conflicted,5,4,,afternoon
+669,honestly not much change,neutral,overwhelmed,3,2,clear,2,2,tense_face,afternoon
+767,by the end kinda calm now.,restless,overwhelmed,3,3,vague,4,3,calm_face,afternoon
+654,Honestly honestly not much change.,focused,restless,1,2,clear,1,4,tired_face,evening
+722,During the session mind was all over the place. After some time back to normal after.,calm,neutral,5,4,clear,5,1,none,afternoon
+532,honestly not much change,calm,overwhelmed,3,2,vague,4,4,none,morning
+600,during the session helped me plan my day. later it changed felt good for a moment.,restless,focused,1,1,clear,1,2,happy_face,evening
+614,"Honestly felt lighter, not fully though. ...",mixed,calm,5,1,clear,2,5,none,night
+1065,kinda calm,focused,restless,4,4,clear,5,2,tense_face,afternoon
+555,"at first some peace, some noise in head. tehn it shifted could focus for a while. ...",focused,neutral,4,2,vague,4,3,,evening
+994,by the end i was unable to come down from the day. my breathing slowed for a moment.,overwhelmed,focused,1,2,conflicted,1,4,,afternoon
+854,mixed honestly,neutral,focused,5,4,vague,4,4,,morning
+560,by the end felt good for a moment.,mixed,overwhelmed,2,4,vague,4,2,happy_face,afternoon
+735,a little lighter,restless,calm,4,1,conflicted,4,3,neutral_face,afternoon
+793,ended up all over the place. mountain visuals made it easier to pause. then it faded again.,restless,focused,4,4,conflicted,2,1,,afternoon
+866,honestly i felt pretty grounded. my breathing slowed for a moment.,calm,neutral,3,4,vague,5,2,calm_face,morning
+675,Honestly kinda calm now.,neutral,restless,1,4,conflicted,4,4,,night
+570,mind was all over the place ...,calm,mixed,5,1,clear,2,2,neutral_face,night
+585,i guess back to normal after.,neutral,restless,2,2,conflicted,5,4,happy_face,night
+785,not sure what changed ...,mixed,focused,3,4,conflicted,3,4,tense_face,morning
+733,mind was all over the place,neutral,overwhelmed,5,1,clear,5,3,none,evening
+750,mind racing,neutral,overwhelmed,5,1,clear,2,3,neutral_face,afternoon
+1028,ended up restless even after. teh rain helped a little. after that i could continue. ...,restless,overwhelmed,5,4,conflicted,1,1,tired_face,morning
+573,Honestly felt better after a bit.,focused,restless,2,1,vague,5,1,neutral_face,afternoon
+1058,woke up feeling in between. mountain visuals made it easier to pause.,mixed,focused,5,3,conflicted,2,2,,afternoon
+850,more clear today,overwhelmed,calm,4,4,clear,2,3,calm_face,evening
+648,it was fine,restless,focused,5,1,clear,4,3,tense_face,afternoon
+814,helped me plan my day,mixed,focused,4,1,vague,3,3,tired_face,morning
+798,tired but okay,mixed,calm,3,4,conflicted,4,1,calm_face,night
+688,honestly breathing slowed down.,restless,neutral,5,5,conflicted,3,2,calm_face,night
+778,okay session,mixed,focused,1,1,conflicted,2,2,none,afternoon
+590,not sure what changed,mixed,calm,1,1,vague,5,5,tired_face,evening
+1048,fine i guess,calm,focused,1,3,vague,1,1,tense_face,night
+747,felt better,calm,overwhelmed,5,3,vague,4,5,none,night
+498,kinda calm now,focused,mixed,5,5,conflicted,3,4,happy_face,evening
+726,it was fine,restless,calm,5,1,clear,3,5,tired_face,morning
+609,by the end felt good for a moment.,focused,overwhelmed,5,3,vague,2,3,,morning
+617,for some reason kinda calm now.,focused,neutral,2,4,conflicted,5,4,none,evening
+616,honestly helped me plan my day.,calm,focused,1,1,conflicted,3,5,happy_face,afternoon
+175,Honestly my mind felt crowded before moving on.,overwhelmed,restless,1,2,vague,3,1,happy_face,night
+567,Honestly could focus for a while.,overwhelmed,neutral,2,2,conflicted,4,4,calm_face,night
+901,hard to focus,neutral,restless,2,5,conflicted,2,3,happy_face,night
+597,Honestly felt good for a moment.,mixed,focused,3,4,conflicted,1,1,neutral_face,afternoon
+524,felt heavy,calm,overwhelmed,5,3,vague,5,2,tense_face,afternoon
+776,not sure what changed ...,overwhelmed,neutral,1,4,vague,4,4,calm_face,evening
+770,somehow i felt kind of blank. my breathing slowed for a moment. still not fully there though.,neutral,calm,3,5,conflicted,2,3,calm_face,evening
+1022,not gonna lie i felt restless even after. ocean audio was nice.,restless,overwhelmed,4,5,conflicted,1,1,happy_face,night
+993,somehow i felt lighter than before. i was more tired than i thought. after that i could continue.,calm,mixed,5,4,conflicted,4,5,tired_face,morning
+481,Honestly mind was all over teh place.,restless,focused,1,1,conflicted,1,2,neutral_face,night
+732,okay session,restless,focused,1,5,conflicted,3,3,calm_face,night
+703,At first okay session.,calm,mixed,4,3,vague,3,2,tired_face,afternoon
+768,not much change,restless,focused,1,2,conflicted,3,5,none,night
+995,hard to focus,focused,overwhelmed,2,1,clear,3,1,tired_face,afternoon
+861,"kind of felt clearer than earlier, but forest sounds worked for a bit.",focused,neutral,2,4,clear,5,4,calm_face,night
+589,"During the session felt good for a moment. Later it changed felt lighter, not fully though.",mixed,calm,5,1,vague,1,2,calm_face,morning
+530,it was fine,calm,focused,3,3,clear,2,4,none,afternoon
+503,felt better after a bit ...,overwhelmed,restless,2,1,conflicted,3,1,tense_face,night
+903,after the session i felt distracted most of the time. i stayed with it anyway. ...,restless,overwhelmed,5,5,clear,5,1,tense_face,morning
+734,started off kind of jumpy. my breathing slowed for a moment.,restless,calm,2,3,clear,2,3,none,night
+500,During the session got distracted again. Then it shifted kept thinking about work.,calm,mixed,3,3,vague,4,4,neutral_face,night
+678,Honestly felt good for a moment. Later it changed mind was all over the place.,calm,restless,5,1,vague,5,4,tense_face,afternoon
+796,Honestly felt better after a bit.,focused,restless,2,1,clear,3,2,tense_face,evening
+4,"the mountain ambience was pleasant, though i can't say it shifted my mood much. idk.",neutral,overwhelmed,1,3,vague,4,4,calm_face,night
+729,At first that helped a little.,neutral,calm,4,1,clear,2,1,none,morning
+782,For some reason not sure what changed.,neutral,focused,2,2,vague,2,4,none,morning
+593,felt better after a bit,overwhelmed,mixed,2,1,clear,4,3,tired_face,afternoon
+780,"felt lighter, not fully though",restless,calm,4,2,clear,1,3,tired_face,evening
+957,"today i was all over the place, but i was more tired than i thought. ...",restless,overwhelmed,1,1,vague,5,3,,afternoon
+681,mind was all over the place ...,overwhelmed,calm,2,1,clear,4,2,none,afternoon
+1012,ended up locked in for a bit. ocean audio was nice. not sure why but it shifted.,focused,mixed,1,2,vague,1,3,,afternoon
+946,"started off more tired than i expected, but this was better than yesterday.",overwhelmed,mixed,4,4,clear,1,5,neutral_face,evening
+834,"ended up pretty even, but i couldn't tell if it was helping at first.",neutral,restless,5,3,conflicted,4,3,,evening
+884,tired but okay ...,mixed,calm,1,5,vague,5,5,calm_face,night
+835,At first honestly not much change.,mixed,restless,5,4,vague,4,2,calm_face,night
+952,after the session i felt a lot quieter inside. my breathing slowed for a moment.,calm,overwhelmed,2,4,conflicted,4,4,tired_face,night
+625,I guess not sure what changed.,restless,neutral,2,4,clear,1,4,neutral_face,evening
+608,got distracted again,focused,mixed,3,5,conflicted,1,3,none,night
+606,it was fine,mixed,focused,2,5,clear,3,5,happy_face,night
+758,"By the end felt lighter, not fully though.",neutral,restless,5,2,vague,4,2,tense_face,morning
+836,At first still a bit off tbh.,neutral,mixed,2,1,vague,2,5,calm_face,morning
+1074,a little lighter,calm,neutral,5,1,vague,3,3,tense_face,afternoon
+816,felt better after a bit,calm,restless,3,1,vague,3,5,happy_face,night
+972,not gonna lie i felt all over the place. the rain helped a little.,restless,overwhelmed,5,1,clear,2,5,,night
+1020,"kind of felt unable to come down from the day, but i had to restart once.",overwhelmed,restless,4,5,vague,3,2,neutral_face,morning
+725,not gonna lie i felt not very different. my breathing slowed for a moment.,neutral,calm,4,5,vague,1,2,tense_face,afternoon

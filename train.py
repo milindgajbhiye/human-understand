@@ -56,25 +56,39 @@ def run_ablation(
     X_meta: np.ndarray,
     y_state: np.ndarray,
 ) -> pd.DataFrame:
-    """Compare text-only vs metadata-only vs combined (5-fold CV)."""
-    from src.models import _make_state_clf
+    """Compare text-only vs metadata-only vs combined (5-fold CV).
+    Uses a lighter 80-tree XGBoost to keep ablation fast."""
     from sklearn.preprocessing import LabelEncoder
 
     le = LabelEncoder()
     y_enc = le.fit_transform(y_state)
 
+    # Lightweight model for ablation (fast CV)
+    import xgboost as xgb
+    def _fast_clf():
+        return xgb.XGBClassifier(
+            n_estimators=80,
+            max_depth=5,
+            learning_rate=0.15,
+            subsample=0.8,
+            colsample_bytree=0.6,
+            eval_metric="mlogloss",
+            use_label_encoder=False,
+            random_state=42,
+            n_jobs=-1,
+        )
+
     configs = {
-        "text_only":   X_text,
-        "meta_only":   X_meta,
-        "text+meta":   X_comb,
+        "text_only": X_text,
+        "meta_only": X_meta,
+        "text+meta": X_comb,
     }
     records = []
     cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
 
     for name, X in configs.items():
-        clf = _make_state_clf()
         scores = cross_validate(
-            clf, X, y_enc,
+            _fast_clf(), X, y_enc,
             cv=cv,
             scoring={"accuracy": "accuracy", "f1_macro": "f1_macro"},
             return_train_score=False,
@@ -119,7 +133,7 @@ def main():
     df = load_data()
 
     print("\n=== [2/5] Preprocessing ===")
-    prep = DataPreprocessor(tfidf_max_features=500)
+    prep = DataPreprocessor(tfidf_max_features=300)
     X_comb, X_text, X_meta, df_proc = prep.fit_transform(df)
 
     y_state = df["emotional_state"].values
@@ -147,13 +161,19 @@ def main():
     intensity_reg_model.fit(X_comb, y_intensity)
 
     # CV evaluation for combined model
-    from src.models import _make_state_clf
+    import xgboost as xgb
     from sklearn.preprocessing import LabelEncoder
-    le = LabelEncoder()
-    y_enc = le.fit_transform(y_state)
+    le_cv = LabelEncoder()
+    y_enc_cv = le_cv.fit_transform(y_state)
     cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+    fast_clf = xgb.XGBClassifier(
+        n_estimators=100, max_depth=5, learning_rate=0.12,
+        subsample=0.8, colsample_bytree=0.7,
+        eval_metric="mlogloss", use_label_encoder=False,
+        random_state=42, n_jobs=-1,
+    )
     cv_scores = cross_validate(
-        _make_state_clf(), X_comb, y_enc,
+        fast_clf, X_comb, y_enc_cv,
         cv=cv,
         scoring={"accuracy": "accuracy", "f1_macro": "f1_macro"},
     )
